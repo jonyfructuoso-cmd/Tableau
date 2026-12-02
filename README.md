@@ -7,7 +7,7 @@ Proyecto final del curso de **Data Visualization con Tableau** en **Coderhouse**
 
 Reporte interactivo para la gerencia general de Starbucks Córdoba que analiza si el **rendimiento comercial** (ventas, ticket promedio, mix de canales) está alineado con la **satisfacción del cliente**, y busca patrones que ayuden a decidir dónde poner el foco comercial y cómo mejorar la experiencia de servicio.
 
-🔗 **[Ver el dashboard en Tableau Public](#)** (https://public.tableau.com:9443/views/Ventas_starbucks_2025/Dashboard1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+🔗 **[Ver el dashboard en Tableau Public](#)** https://public.tableau.com/app/profile/jonathan.fructuoso/viz/Ventas_starbucks_2025/Dashboard1
 
 ## 📌 Objetivo
 
